@@ -1,0 +1,8 @@
+# Flutter platform scaffolding is generated boilerplate, not authored code.
+# Excluding it makes GitHub report this repository as Dart.
+android/** linguist-vendored
+ios/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+windows/** linguist-vendored
+web/** linguist-vendored
